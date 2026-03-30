@@ -214,7 +214,7 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 20px;
+  gap: 120px;
   text-align: center;
   padding: 0 24px;
 }
@@ -295,6 +295,10 @@ body {
 }
 
 @media (max-width: 640px) {
+  .tagline {
+    font-size: 24px;
+  }
+
   .nav-btn {
     width: 60px;
     height: 60px;
